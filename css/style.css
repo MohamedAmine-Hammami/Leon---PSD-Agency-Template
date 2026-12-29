@@ -1,0 +1,56 @@
+/* Global Rules */
+* {
+    margin:0;
+    box-sizing:border-box;
+}
+
+:root {
+    --main-color:#10cab7;
+    --secondary-color:#2c4755;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+}
+
+.container {
+    padding:0 1rem;
+    margin:0 auto;
+}
+
+/* Small Screens */
+@media (min-width:576px) {
+    .container {
+        width:550px;
+    }
+}
+
+/* Medium Screens */
+@media (min-width:768px) {
+    .container {
+        width:750px;
+    }
+}
+
+/* Large Screens */
+@media (min-width:992px) {
+    .container {
+        width:970px;
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width:1200px) {
+    .container {
+        width:1170px;
+    }
+}
+
+/* Extra Extra Large Screens */
+@media (min-width:1400px) {
+    .container {
+        width:1350px;
+    }
+}
+
+/* End Global Rules */

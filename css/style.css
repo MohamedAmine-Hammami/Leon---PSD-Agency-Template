@@ -54,3 +54,118 @@ body {
 }
 
 /* End Global Rules */
+/* header */
+.header {
+    height:5vh;
+}
+
+.header .container {
+    height:100%;
+    display:flex;
+    justify-content: space-between;
+    align-items:flex-end;
+}
+
+.header .logo {
+    width: 40px;
+    height: 40px;
+    display:flex;
+    align-items: flex-end;
+    justify-content: space-around;
+}
+
+.header .logo .bar {
+    width:5px;
+    height: 60%;
+    background-color:var(--secondary-color,#2c4755)
+}
+
+.header .logo .circle {
+    width: 60%;
+    height: 60%;
+    border-radius:50%;
+    border:5px solid var(--main-color,#10cab7)
+}
+
+.header .links .menu {
+    width: 30px;
+    height: 35px;
+    display: flex;
+    gap: 20%;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    justify-content:flex-end;
+}
+
+.header .links .menu span {
+    width: 100%;
+    height:7%;
+    background-color:black;
+}
+
+.header .links .menu span:nth-child(2) {
+    width:60%;
+    transition:300ms ease;
+}
+
+.header .links .menu:hover span:nth-child(2) {
+    width:100%;
+}
+
+.header .links {
+    position:relative;
+}
+
+.header .links ul {
+    width: 200px;
+    position:absolute;
+    list-style:none;
+    right:0;
+    background-color:var(--secondary-color,#2c4755);
+    padding:1em;
+    top: calc(100% + 15px);
+    z-index: 1;
+    display:none;
+}
+
+.header .links:hover ul {
+    display:block;
+}
+
+.header .links ul::before {
+    content:"";
+    position:absolute;
+    border: 15px solid;
+    top: -30px;
+    right:0;
+    border-color: transparent transparent var(--secondary-color) transparent;
+}
+
+.header .links ul li {
+    padding:.3em
+}
+
+.header .links ul li a {
+    width:45%;
+    color:white;
+    text-decoration:none;
+    display:block;
+    transition:300ms ease;
+    padding:.1em;
+    position:relative; 
+}
+
+.header .links ul li:hover a {
+    font-weight:bold;
+    margin-left:50%;
+    translate:-50%;
+    text-align:center; 
+}
+
+.header .links ul li:hover {
+    background-color:#15232ac2;
+}
+
+.header .links ul li + li {
+   margin-top:.5em;
+}
